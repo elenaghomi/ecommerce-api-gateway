@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "name": "ecommerce-api-gateway",
+  "functions": {
+    "api/route.js": {
+      "memory": 128,
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/route.js" }
+  ]
+}
